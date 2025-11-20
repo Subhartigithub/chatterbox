@@ -1,4 +1,4 @@
-@echo off
+@echo on
 TITLE TTS Server
 
 ECHO Starting the TTS Server...

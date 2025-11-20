@@ -21,29 +21,24 @@ paths:
 generation_defaults:
   temperature: 0.8
   exaggeration: 0.5
-  cfg_weight: 0.5
+  cfg_weight: 0.1
   seed: 0
-  speed_factor: 1.0
-  language: en
+  speed_factor: 1
+  language: hi
 audio_output:
   format: wav
   sample_rate: 24000
   max_reference_duration_sec: 30
 ui_state:
-  last_text: 'The solar system consists of the Sun and the astronomical objects gravitationally
-    bound in orbit around it.
-
-    Mars, often called the Red Planet, is the fourth planet from the Sun. It is a
-    terrestrial planet with a thin atmosphere, having surface features reminiscent
-    both of the impact craters of the Moon and the volcanoes, valleys, deserts, and
-    polar ice caps of Earth.This app converts text into high-quality speech in multiple
-    languages. Users can input text and select a language
-
-    '
+  last_text: "\u092A\u093F\u091B\u0932\u0947 \u092E\u0939\u0940\u0928\u0947 \u0939\
+    \u092E\u0928\u0947 \u090F\u0915 \u0928\u092F\u093E \u092E\u0940\u0932 \u0915\u093E\
+    \ \u092A\u0924\u094D\u0925\u0930 \u091B\u0941\u0906: \u0939\u092E\u093E\u0930\u0947\
+    \ YouTube \u091A\u0948\u0928\u0932 \u092A\u0930 \u0926\u094B \u0905\u0930\u092C\
+    \ \u0935\u094D\u092F\u0942\u091C\u093C\u0964"
   last_voice_mode: clone
   last_predefined_voice: Emily.wav
-  last_reference_file: rock.mp3
-  last_seed: 42
+  last_reference_file: SubhartI_University_has_pledged_to_serve_the_Indian_Army._CZIsCROLaiM_-_AudioTrimmer.com_.wav
+  last_seed: 0
   last_chunk_size: 270
   last_split_text_enabled: true
   hide_chunk_warning: false
